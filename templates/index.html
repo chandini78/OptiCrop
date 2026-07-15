@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>OptiCrop</title>
+</head>
+
+<body>
+
+<h2>Smart Crop Recommendation</h2>
+
+<form method="POST">
+
+Nitrogen:
+<input type="number" name="N"><br><br>
+
+Phosphorus:
+<input type="number" name="P"><br><br>
+
+Potassium:
+<input type="number" name="K"><br><br>
+
+Temperature:
+<input type="number" step="0.1" name="temperature"><br><br>
+
+Humidity:
+<input type="number" step="0.1" name="humidity"><br><br>
+
+pH:
+<input type="number" step="0.1" name="ph"><br><br>
+
+Rainfall:
+<input type="number" step="0.1" name="rainfall"><br><br>
+
+<input type="submit" value="Predict">
+
+</form>
+
+<h2>{{ crop }}</h2>
+
+</body>
+
+</html>
